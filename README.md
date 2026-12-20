@@ -113,5 +113,6 @@ Experience leading mobile engineering teams, architecture ownership, technical d
 
 - **Email:** maddy.lucky4u@gmail.com
 - **GitHub:** [@alok1upadhyay](https://github.com/alok1upadhyay)
+- **LinkedIn:** [Alok Upadhyay](https://www.linkedin.com/in/alok-upadhyay-44656a15/)
 
 *Architecting systems. Building with AI. Shipping products. Researching security.*
